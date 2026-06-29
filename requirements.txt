@@ -1,6 +1,6 @@
 streamlit
 pandas
-numpy
+numpygit status
 scikit-learn
 joblib
 matplotlib
